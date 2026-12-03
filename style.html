@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>dorm members</title>
+    <style>
+        .header {
+            background-color: lightblue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .table-section {
+            background-color: lightyellow;
+            padding: 15px;
+            margin-top: 10px;
+        }
+
+        .form-section {
+            background-color: lightgreen;
+            padding: 15px;
+            margin-top: 10px;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- DIV 1: Header section -->
+    <div class="header">
+        <h1>Dorm 05/211</h1>
+        <p>Welcome to our <span class="highlight">dorm members</span> page!</p>
+    </div>
+
+    <br>
+
+    <a href="https://www.google.com/search?q=shahed">
+        Search Shahed
+    </a>
+
+    <!-- DIV 2: Table section -->
+    <div class="table-section">
+
+        <h2>Our Dorm Members</h2>
+
+        <table border="1" cellpadding="5" cellspacing="5">
+            <caption>Dorm 05/211</caption>
+
+            <tr>
+                <th colspan="3">Survivors</th>
+            </tr>
+
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td><span class="highlight">Fire</span></td>
+                <td>Data.S</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Sam</td>
+                <td>Computer.S</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Mekdi</td>
+                <td>Industrial.E</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Saron</td>
+                <td rowspan="3">Software.E</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Samri</td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Ribka</td>
+            </tr>
+
+        </table>
+    </div>
+
+    <!-- DIV 3: Form section -->
+    <div class="form-section">
+
+        <h2>Registration Form</h2>
+
+        <form action="sumit.php" method="post">
+
+            <label for="fname">First name:</label>
+            <input type="text" id="fname" name="fname">
+            <br><br>
+
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname">
+            <br><br>
+
+            <label for="date">Birth date:</label>
+            <input type="date" id="date" name="birth_date">
+            <br><br>
+
+            <label for="volume">Volume:</label>
+            <input type="range" id="volume" name="volume"
+                   min="0" max="100">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label for="file">Upload file:</label>
+            <input type="file" id="file" name="file">
+            <br><br>
+
+            <p>My favorite girl:</p>
+
+            <input type="checkbox" name="favorite[]" value="mekdi"> Mekdi
+            <br><br>
+
+            <input type="checkbox" name="favorite[]" value="sam"> Sam
+            <br><br>
+
+            <input type="checkbox" name="favorite[]" value="samri"> Samri
+            <br><br>
+
+            <input type="checkbox" name="favorite[]" value="fire"> Fire
+            <br><br>
+
+            <input type="checkbox" name="favorite[]" value="ribka"> Ribka
+            <br><br>
+
+            <input type="checkbox" name="favorite[]" value="sebah"> Sebah
+            <br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+    </div>
+
+    <!-- DIV 4: Footer -->
+    <div class="header">
+        <p>Made by <span class="highlight">Dorm 05/211</span></p>
+    </div>
+
+</body>
+</html>
